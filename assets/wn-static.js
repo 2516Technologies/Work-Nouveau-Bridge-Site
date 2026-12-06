@@ -3,7 +3,7 @@
   // ---- CONFIG ---------------------------------------------------------
   // 1) Contact form: create a free form at formspree.io (recipient hello@worknouveau.co)
   //    and paste its endpoint here, e.g. https://formspree.io/f/abcdwxyz
-  var CONTACT_ENDPOINT = 'https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID';
+  var CONTACT_ENDPOINT = 'https://formspree.io/f/xkjbnryw';
   // 2) Newsletter: paste the "form action" URL from a Mailchimp embedded form
   //    (Audience > Signup forms > Embedded forms). Leave empty to use an email fallback.
   var NEWSLETTER_URL = '';
